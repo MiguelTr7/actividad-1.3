@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+</head>
+<body>
+    <h1>Clase 2 - Favicon - Block - Canvas </h1>
+    <h2>Inline y Block</h2>
+
+    <div style="background-color: chocolate;">Soy un elemento en bloque</div>
+    <div style="background-color: chocolate;">Soy una etiqueta</div>
+    <div style="background-color: chocolate;">Soy una etiqueta spam</div>
+
+    <p>Este es mi primer archivo HTML en Visual Studio Code.</p>
+
+    <section>
+        <h2>Canvas</h2>
+        <canvas id="miCanvas"
+                width="300" height="300"
+                style="border: 1px solid tomato;">
+            Tu navegador no soporta Canvas
+        </canvas>
+    </section>
+
+    <script> 
+        // Variables para obtener el contexto
+        var canvas = document.getElementById("miCanvas");
+        // Una variable para el contexto
+        var ctx = canvas.getContext("2d");
+
+        // Dibujar dentro de canvas 
+        ctx.fillStyle = "green";
+        ctx.fillRect(20, 20, 100, 50);
+
+        // Dibujar una segunda caja 
+        ctx.strokeStyle = "blue";  // ← corregido de "trokeStyle"
+        ctx.strokeRect(0, 0, 100, 50);  // ← usando strokeRect para trazo
+
+        // Escribir un texto dentro de la cajita
+        ctx.font = "16px Arial";
+        ctx.fillStyle = "green";
+        ctx.fillText("Hola duoc", 80, 120);
+    </script>
+</body>
+</html>
+
+
+-----------------
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Negocio de Mascotas</title>
+</head>
+<body>
+    <header>
+        <h1>PetLovers Chile</h1>
+        <p>Tu tienda de confianza para el cuidado de tus mascotas</p>
+    </header>
+
+    <section>
+        <h2>Historia del negocio</h2>
+        <p>PetLovers fue fundada en 2015 por dos amantes de los animales, Carla Rojas y Tomás Méndez. Desde entonces, se han dedicado a brindar productos y servicios de calidad para mascotas en todo Chile.</p>
+        <img src="" alt="Historia PetLovers" width="300">
+    </section>
+
+    <section>
+        <h2>Ubicación y sucursales</h2>
+        <p>Actualmente contamos con sucursales en las siguientes ciudades:</p>
+        <ul>
+            <li>Santiago</li>
+            <li>Valparaíso</li>
+            <li>Concepción</li>
+            <li>La Serena</li>
+        </ul>
+        <img src="" alt="Mapa de Chile" width="300">
+    </section>
+
+    <section>
+        <h2>Productos y servicios</h2>
+        <p>En PetLovers ofrecemos una variedad de productos y servicios, tales como:</p>
+        <ol>
+            <li>Alimentos para perros y gatos</li>
+            <li>Juguetes y accesorios</li>
+            <li>Baño y peluquería</li>
+            <li>Atención veterinaria</li>
+        </ol>
+        <img src="" alt="Productos para mascotas" width="300">
+    </section>
+
+    
+    </section>
+</body>
+</html>
